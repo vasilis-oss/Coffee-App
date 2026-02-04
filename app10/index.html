@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <div class="container">
+        <h1>Coffee App</h1>
+
+        <div class="username">
+            <input type="text" id="username" placeholder="Enter your name" required>
+
+        </div>
+
+        <div class="product">
+            <h1>coffee's</h1>
+
+            <div class="items">
+                <span id="item1">Greek Coffee €2</span>   
+                <input type="hidden"  id="priceGrCoffe" value="2">
+                <button onclick="decreaseBtn()">-</button> 
+                <button onclick="increaseBtn()">+</button> 
+                <span id="grCoffee">0</span>
+            </div>
+                
+            <div class="items">
+                <span id="item2">Freddo  €3</span>  
+                <input type="hidden"  id="priceFreddo" value="3"> 
+                <button onclick="decreaseBtn1()">-</button>
+                <button onclick="increaseBtn1()">+</button>
+                <span id="freddo">0</span>   
+            </div>
+
+            <div class="items">
+                <span id="item3">Cappuccino €3.5</span>
+                <input type="hidden"  id="priceCupuchino" value="3.5">   
+                <button onclick="decreaseBtn2()">-</button>
+                <button onclick="increaseBtn2()">+</button>
+                <span id="cupuchino">0</span> 
+            </div>
+                
+                
+            <button id="btn">Send</button>
+
+
+        </div>
+
+
+        <div class="result"><p id="details"></p></div>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
